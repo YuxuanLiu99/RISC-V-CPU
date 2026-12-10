@@ -3,6 +3,7 @@
 !*/
 !/.gitignore
 !/README.md
+!/LICENSE
 !/Single Cycle CPU/**/*.v
 !/Pipelined CPU/**/*.v
 !/Single Cycle CPU/*.s
