@@ -1,12 +1,12 @@
-# Include only the course source and selected test inputs.
+# Include only the CPU source and selected test inputs.
 *
 !*/
 !/.gitignore
 !/README.md
-!/LA6/**/*.v
-!/LA7/**/*.v
-!/LA6/*.s
-!/LA7/*.s
-!/LA7/*.asm
-!/LA6/Verilog_Project_Testbench/ProjectSource/riscvtest_v1.txt
-!/LA7/Verilog_project_with_testbench (1)/ProjectSource/riscvtest_v1.txt
+!/Single Cycle CPU/**/*.v
+!/Pipelined CPU/**/*.v
+!/Single Cycle CPU/*.s
+!/Pipelined CPU/*.s
+!/Pipelined CPU/*.asm
+!/Single Cycle CPU/Verilog_with_testbench/ProjectSource/riscvtest_v1.txt
+!/Pipelined CPU/Verilog_with_testbench/ProjectSource/riscvtest_v1.txt
